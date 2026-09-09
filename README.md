@@ -139,17 +139,6 @@ development and debugging practices.
 
 ---
 
-## 🎯 Currently Learning
-
-- Advanced Spring Boot
-- Spring Security
-- JWT Authentication
-- REST API Development
-- Data Structures & Algorithms
-- Full Stack Development
-- Backend System Design
-
----
 
 ## 📊 GitHub Stats
 

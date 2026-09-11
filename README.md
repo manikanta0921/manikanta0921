@@ -48,6 +48,10 @@ incident analysis and intelligent resolution.
 
 Full-stack e-commerce application combining a Spring Boot backend
 with a React.js frontend.
+🌐 Deployment
+The application is deployed using Vercel.
+
+🔗 Live Application: https://gocart-ivory-sigma.vercel.app/
 
 🔗 [View Project](https://github.com/manikanta0921)
 

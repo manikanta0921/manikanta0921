@@ -44,16 +44,15 @@ incident analysis and intelligent resolution.
 🔗 [View Project](https://github.com/manikanta0921/ai-incident-intelligence)
 
 ### 🛒 GoCart
-**Java | Spring Boot | React.js | PostgreSQL**
+### 🛒 GoCart
+**Next.js | React.js | JavaScript | Tailwind CSS | Redux | Prisma | PostgreSQL | Clerk**
 
-Full-stack e-commerce application combining a Spring Boot backend
-with a React.js frontend.
-🌐 Deployment
-The application is deployed using Vercel.
+Full-stack e-commerce application featuring product management,
+authentication, state management, and a responsive shopping experience.
 
 🔗 Live Application: https://gocart-ivory-sigma.vercel.app/
 
-🔗 [View Project](https://github.com/manikanta0921)
+🔗 [View Project](https://github.com/manikanta0921/gocart)
 
 ### 🏫 School Management System
 **Java | Spring Boot | Hibernate | PostgreSQL**

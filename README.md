@@ -17,13 +17,22 @@ AI-powered software solutions.
 
 **Backend:** Spring Boot, Spring MVC, Spring Data JPA, Hibernate, REST APIs, JDBC
 
-**Frontend:** React.js, HTML5, CSS3
+**Frontend:** React.js, HTML5, CSS3, Flutter
 
 **Database:** PostgreSQL, MySQL
 
-**Tools:** Git, GitHub, Maven, Postman, IntelliJ IDEA
+**Tools:** Git, GitHub, Maven, Postman, IntelliJ IDEA, Android Studio, Docker
 
 **Concepts:** OOP, Collections, DSA, MVC, Exception Handling
+Software Engineer Intern | Codethra
+
+## 💼 Experience
+Gopiverse Universal IT Solution | [July 2026 – Nov 2026]
+
+Worked on backend development and REST API integration for web application modules.
+Assisted in implementing and testing API endpoints using Java and Spring Boot.
+Supported API integration between frontend components and backend services.
+Debugged application issues, identified errors and assisted in troubleshooting.
 
 ## 💼 Training
 
